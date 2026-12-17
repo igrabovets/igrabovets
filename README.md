@@ -1,16 +1,20 @@
-## Hi there 👋
+# Привіт, я Ірина (IRYNA) 👋
 
-<!--
-**igrabovets/igrabovets** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Авторка та розробниця аналітичного вебзастосунку **DELOGIKA**.  
+Спеціалізуюся на OSINT, перевірці фактів, виявленні логічних хиб та створенні практичних ШІ-інструментів.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔍 Екосистема DELOGIKA
+
+* **Веб-додаток «DELOGIKA»** — розбір маніпуляцій і логічних хиб у текстах, зображеннях, YouTube та TikTok: [delogika.vercel.app](https://delogika.vercel.app)
+* **YouTube «DELOGIKA»** — відеорозбори та аналіз публічних заяв: [youtube.com/@delogika_ua](https://youtube.com/@delogika_ua)
+* **Telegram «DELOGIKA»** — аудит виступів, нотатки та стратегії: [t.me/delogika](https://t.me/delogika)
+* **Підтримка проєкту** — оплата серверів та ШІ-аналізу: [delogika.vercel.app/support](https://delogika.vercel.app/support)
+
+---
+
+### 🛠️ Чим займаюся
+* **Аналітика та медіаграмотність:** холодний розтин публічних виступів, пошук логічних помилок та внутрішніх суперечностей.
+* **ШІ-розробка:** збірка вебзастосунків на базі сучасних мовних моделей (Next.js, Vercel, Supabase, Gemini API).
+* **OSINT та фактчек:** робота з відкритими джерелами та перевірка даних.
